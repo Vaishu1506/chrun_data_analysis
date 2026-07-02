@@ -10,6 +10,8 @@ A comprehensive Power BI dashboard for analyzing Honda motorcycle sales performa
 > Add your dashboard screenshot here.
 
 ![Dashboard](dashboard.png)
+<img width="1331" height="745" alt="image" src="https://github.com/user-attachments/assets/0321df6b-f4e1-4142-baa5-097f50b17c6d" />
+
 
 ---
 
