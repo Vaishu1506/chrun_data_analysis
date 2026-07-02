@@ -1,73 +1,73 @@
-# chrun_data_analysis
-# 🏍️ Honda Motorcycle Sales Dashboard | Power BI
+# 📊 Churn Data Analysis Dashboard | Power BI
 
-A comprehensive Power BI dashboard for analyzing Honda motorcycle sales performance. This dashboard provides insights into sales, profits, customer ratings, finance, insurance, and regional sales trends through interactive visualizations.
+An interactive Power BI dashboard designed to analyze customer churn behavior using multiple business metrics. The dashboard provides actionable insights into churn rates, customer demographics, subscription plans, device usage, network types, payment methods, and user engagement to support data-driven decision-making.
 
 ---
 
 ## 📊 Dashboard Preview
 
-> Add your dashboard screenshot here.
+> Add your dashboard screenshot below.
 
-![Dashboard](dashboard.png)
-<img width="1331" height="745" alt="image" src="https://github.com/user-attachments/assets/0321df6b-f4e1-4142-baa5-097f50b17c6d" />
+<img width="1331" height="745" alt="Screenshot 2026-07-02 210431" src="https://github.com/user-attachments/assets/308c1284-906e-43f8-b458-3180b7dde3d3" />
 
 
 ---
 
 ## 📌 Project Overview
 
-This Power BI dashboard helps analyze Honda motorcycle sales data by providing key business insights. It enables users to monitor sales performance, customer satisfaction, financial metrics, and regional trends for better decision-making.
+The Churn Data Analysis Dashboard helps businesses identify patterns behind customer churn by analyzing user demographics, subscription plans, payment methods, device types, and network usage. Interactive filters and visualizations allow users to explore key trends and improve customer retention strategies.
 
 ---
 
 ## ✨ Features
 
 - 📈 Interactive Power BI Dashboard
-- 🏍️ Motorcycle-wise Sales Analysis
-- 💰 Gross Profit & Net Sales Analysis
-- ⭐ Customer Rating Analysis
-- 💳 Payment Mode Distribution
-- 🛡️ Insurance Amount Analysis
-- 💵 Finance Amount Analysis
-- 🌍 State-wise Sales Distribution
-- 📅 Monthly Gross Profit Trend
-- 🛒 Sales Channel Analysis
-- 🔍 Interactive Filters (Bike Selection)
+- 👥 Customer Churn Analysis
+- 📱 Device-wise Churn Rate
+- 🌐 Network Type Analysis (5G, WiFi, 4G)
+- 💳 Payment Method Analysis
+- 🎵 Genre Preference Analysis
+- 📅 Subscription Plan Comparison
+- 👨‍👩‍👧‍👦 Gender-wise Churn Analysis
+- 🎂 Age Group Analysis
+- ⚡ Buffering Time Impact on Churn
+- 🎛️ Interactive Filters and Slicers
 
 ---
 
-## 📊 Dashboard KPIs
+## 📊 Key Performance Indicators (KPIs)
 
-- Total Orders
-- Average Customer Rating
-- Gross Profit
-- Net Sales Amount
-- Cost Price
-- Insurance Amount
-- Average Finance Amount
+- Total Listening Hours
+- Total Users
+- Active Users
+- Overall Churn Rate
+- Device-wise Churn Rate
+- Network-wise Churn Rate
+- Subscription Plan Performance
+- Churn Percentage Change
 
 ---
 
-## 📈 Visualizations Used
+## 📈 Dashboard Visualizations
 
 - KPI Cards
 - Donut Charts
-- Line Chart
-- Waterfall Chart
-- Bar Chart
-- Slicers
-- Images
-- Interactive Navigation
+- Bar Charts
+- Clustered Column Charts
+- Line Charts
+- Combo Charts
+- Data Tables
+- Interactive Slicers
+- Navigation Buttons
 
 ---
 
 ## 🛠️ Tools & Technologies
 
 - Microsoft Power BI Desktop
-- Microsoft Excel / CSV Dataset
-- DAX (Data Analysis Expressions)
+- Microsoft Excel / CSV
 - Power Query
+- DAX (Data Analysis Expressions)
 - Data Modeling
 
 ---
@@ -75,10 +75,10 @@ This Power BI dashboard helps analyze Honda motorcycle sales data by providing k
 ## 📂 Project Structure
 
 ```
-Honda-Sales-Dashboard/
+Churn-Data-Analysis-Dashboard/
 │
-├── Dashboard.pbix
-├── Dataset.xlsx
+├── Churn Dashboard.pbix
+├── Churn Dataset.xlsx
 ├── dashboard.png
 ├── README.md
 └── LICENSE
@@ -88,22 +88,22 @@ Honda-Sales-Dashboard/
 
 ## 🚀 Getting Started
 
-### Requirements
+### Prerequisites
 
 - Microsoft Power BI Desktop
 
-### Steps
+### Installation
 
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Honda-Sales-Dashboard.git
+git clone https://github.com/your-username/Churn-Data-Analysis-Dashboard.git
 ```
 
-2. Open the project
+2. Open the dashboard
 
 ```
-Dashboard.pbix
+Churn Dashboard.pbix
 ```
 
 3. Refresh the dataset if required.
@@ -112,20 +112,43 @@ Dashboard.pbix
 
 ## 📊 Business Insights
 
-- Analyze motorcycle sales performance.
-- Compare gross profit and cost price.
-- Monitor customer satisfaction ratings.
-- Evaluate different payment methods.
-- Track insurance and finance amounts.
-- Compare sales across different states.
-- Identify monthly sales trends.
-- Analyze showroom, online, and corporate sales.
+This dashboard provides valuable insights into:
+
+- Customer churn trends
+- Active vs Churned users
+- Gender-based churn analysis
+- Age group comparison
+- Device performance
+- Network performance
+- Payment method preferences
+- Subscription plan effectiveness
+- Buffering time impact on churn
+- User music genre preferences
+
+---
+
+## 📂 Dataset
+
+The dataset contains information such as:
+
+- User ID
+- Gender
+- Age Group
+- Device Type
+- Network Type
+- Payment Method
+- Subscription Plan
+- Auto Renewal Status
+- Buffering Time
+- Genre Preference
+- User Status (Active/Churned)
+- Churn Rate
 
 ---
 
 ## 📸 Dashboard Screenshot
 
-Replace this image with your own dashboard screenshot.
+Place the dashboard image inside your project folder.
 
 ```
 dashboard.png
@@ -133,34 +156,26 @@ dashboard.png
 
 ---
 
-## 🎯 Future Improvements
+## 🎯 Future Enhancements
 
-- Sales Forecasting
-- AI-based Trend Analysis
+- AI-based Churn Prediction
+- Customer Lifetime Value Analysis
+- Real-time Dashboard Integration
 - Customer Segmentation
-- Dealer Performance Dashboard
-- Inventory Analysis
-- Mobile Responsive Dashboard
-- Real-time Data Refresh
+- Predictive Analytics
+- Geographic Churn Analysis
+- Personalized Retention Strategy Dashboard
 
 ---
 
-## 📚 Dataset
+## 💼 Business Use Cases
 
-The dataset contains information about:
-
-- Motorcycle Model
-- Order ID
-- Customer Rating
-- Sales Amount
-- Gross Profit
-- Cost Price
-- Insurance Amount
-- Finance Amount
-- Payment Mode
-- State
-- Sales Channel
-- Order Date
+- Customer Retention Strategy
+- Subscription Business Analysis
+- Streaming Platform Analytics
+- Marketing Campaign Evaluation
+- Customer Behavior Analysis
+- Business Intelligence Reporting
 
 ---
 
@@ -169,7 +184,8 @@ The dataset contains information about:
 Contributions are welcome!
 
 1. Fork the repository
-2. Create a new branch
+
+2. Create a feature branch
 
 ```bash
 git checkout -b feature-name
@@ -200,18 +216,16 @@ This project is licensed under the MIT License.
 ## 👨‍💻 Author
 
 Vaishnavi Ghadge
-
-- GitHub: https://github.com/vaishnavi-ghadge
-
+- GitHub: https://github.com/Vaishnavi-ghadge
 
 ---
 
 ## ⭐ Support
 
-If you found this project useful, please consider giving it a ⭐ on GitHub.
+If you found this project useful, please consider giving it a ⭐ on GitHub. It helps others discover the project and supports future development.
 
 ---
 
 ## 📧 Contact
 
-If you have any questions or suggestions, feel free to open an Issue or submit a Pull Request.
+For any questions, suggestions, or collaborations, feel free to open an Issue or contact me through GitHub.
